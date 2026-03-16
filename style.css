@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+h1,
+h3,
+p,
+a {
+  margin: 0;
+  color: #333;
+}
+
+h3 {
+  font-size: 0.9em;
+  font-weight: bold;
+  padding: 8px 0;;
+}
+
+p {
+  font-size: 0.9em;
+}
+
+h1 {
+  padding: 80px;
+  text-align: center;
+  text-decoration: underline;
+}
+
+.box {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.text-link {
+  text-decoration: none;
+
+}
+.text-link:hover {
+  color: #666;
+}
+
+.header {
+  display: flex;
+  height: 60px;
+  padding: 8px;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+}
+
+.header .logo-parent {
+  height: 100%;
+}
+
+.header img {
+  height: 100%;
+}
+
+.header .spacer {
+  width: 400px;
+}
+
+.main-visual {
+  height: 600px;
+  overflow: hidden;
+}
+
+.main-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about.box {
+  max-width: 600px;
+}
+
+.about img {
+  width: 20%;
+  border-radius: 50%;
+}
+
+.about-text {
+  width: 80%;
+}
+
+.tricycle.box {
+  padding: 0 20px;
+  max-width: 800px;
+}
+
+.tricycle.box > div {
+  flex: 1;
+}
+
+.tricycle img {
+  width: 100%;
+}
+
+footer {
+  margin: 100px 0 20px;
+  text-align: center;
+}
+
+@media (max-width:768px) {
+  .about.box {
+    flex-direction: column;
+  }
+  .tricycle.box {
+    flex-direction: column;
+    padding: 0;
+    gap: 60px;
+  }
+}
